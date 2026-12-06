@@ -1,5 +1,5 @@
-/* 교대달력 서비스 워커 — 앱 설치(PWA) 지원 + 오프라인 캐시. 버전: v1.0.53 */
-var CACHE = 'shiftcal-v1.0.53';
+/* 교대달력 서비스 워커 — 앱 설치(PWA) 지원 + 오프라인 캐시. 버전: v1.0.54 */
+var CACHE = 'shiftcal-v1.0.54';
 var ASSETS = [
   './',
   './index.html',
